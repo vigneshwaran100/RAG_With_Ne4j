@@ -1,0 +1,40 @@
+# # requirements.txt
+# langchain>=0.1.0
+# langchain-community>=0.0.10
+# langchain-openai>=0.0.5
+# langchain-text-splitters>=0.0.1
+# neo4j>=5.0.0
+# pymupdf>=1.23.0
+# python-docx>=1.1.0
+# openai>=1.0.0
+# python-dotenv>=1.0.0
+
+# flask>=2.0.0
+# flask-cors>=3.0.0
+
+# LangChain & LLM packages
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-openai>=0.0.5
+langchain-text-splitters>=0.0.1
+langchain-huggingface>=0.0.1
+
+# Embeddings & ML
+sentence-transformers>=2.2.0
+numpy>=1.24.0
+
+# Database
+neo4j>=5.0.0
+
+# Document Processing
+pymupdf>=1.23.0
+python-docx>=1.1.0
+docx2txt>=0.5
+
+# API & Environment
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# Web Framework
+flask>=2.0.0
+flask-cors>=3.0.0
